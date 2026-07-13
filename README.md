@@ -11,6 +11,12 @@ The project has these main parts:
 - `code/server/` and `code/client/` - Motivo Studio backend and frontend.
 - `experiments/` - reproducible compiler benchmark suite backing the thesis evaluation.
 
+
+
+https://github.com/user-attachments/assets/7c44ec1f-d283-4069-b122-71890e7948b7
+
+
+
 ## Repository Layout
 
 ```text
