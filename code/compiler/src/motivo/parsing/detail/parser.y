@@ -145,7 +145,7 @@
 %type <std::vector<ast::VoiceItem>>           voice_body
 %type <std::vector<ast::TypedParameter>>      opt_param_list param_list
 %type <ast::TypedParameter>                   param
-%type <types::Type>                       type
+%type <types::Type>                           type
 %type <ast::Block>                            block stmt_list
 %type <ast::StatementPtr>                     stmt var_decl_stmt assign_stmt
 %type <ast::StatementPtr>                     play_stmt for_stmt if_stmt loop_stmt
